@@ -1,5 +1,4 @@
 # itstore-dubai
-# IT Store Dubai
 
 IT Store Dubai is a trusted supplier of IT hardware, laptops, servers, storage, networking equipment, and enterprise technology solutions across the UAE.
 
@@ -38,7 +37,5 @@ Looking to buy HP laptop in Dubai? IT Store Dubai offers a wide range of HP busi
 
 ## Website
 https://itstoredubai.com/
-
-https://itstoredubai.com
 
 For the latest HP laptop deals and enterprise IT solutions, visit IT Store Dubai.
